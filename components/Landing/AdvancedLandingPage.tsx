@@ -50,7 +50,7 @@ const LogoIcon = () => (
 
 // Animated Counter Component
 const AnimatedCounter = ({ end, duration = 2000, suffix = '' }: { end: number; duration?: number; suffix?: string }) => {
-  const [count, setCount] = useState(0);
+  const [count, setCount] = useState(120);
   const ref = useRef<HTMLDivElement>(null);
   const isInView = useInView(ref, { once: true });
 
@@ -207,7 +207,7 @@ const AdvancedLandingPage: React.FC<AdvancedLandingPageProps> = ({ onGetStarted,
               className="text-center"
             >
               <div className="text-2xl sm:text-3xl lg:text-4xl font-bold text-white">
-                <AnimatedCounter end={10000} suffix="+" />
+                <AnimatedCounter end={10000} suffix="2+" />
               </div>
               <p className="text-gray-400 mt-1 sm:mt-2 text-sm sm:text-base">Active Users</p>
             </motion.div>
@@ -218,7 +218,7 @@ const AdvancedLandingPage: React.FC<AdvancedLandingPageProps> = ({ onGetStarted,
               className="text-center"
             >
               <div className="text-2xl sm:text-3xl lg:text-4xl font-bold text-white">
-                <AnimatedCounter end={2500} suffix="+" />
+                <AnimatedCounter end={2500} suffix="9+" />
               </div>
               <p className="text-gray-400 mt-1 sm:mt-2 text-sm sm:text-base">Successful Matches</p>
             </motion.div>
@@ -229,7 +229,7 @@ const AdvancedLandingPage: React.FC<AdvancedLandingPageProps> = ({ onGetStarted,
               className="text-center"
             >
               <div className="text-2xl sm:text-3xl lg:text-4xl font-bold text-white">
-                <AnimatedCounter end={150} suffix="+" />
+                <AnimatedCounter end={150} suffix="4+" />
               </div>
               <p className="text-gray-400 mt-1 sm:mt-2 text-sm sm:text-base">Startups Launched</p>
             </motion.div>
