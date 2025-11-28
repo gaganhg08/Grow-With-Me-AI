@@ -40,7 +40,7 @@ const GeometricPattern = () => {
 // Professional Logo Component
 const LogoIcon = () => (
   <img 
-    src="/myicon4.png" 
+    src="myicon4.png" 
     alt="G Logo" 
     width="37" 
     height="37" 
