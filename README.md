@@ -125,9 +125,6 @@ Make sure to add your `GEMINI_API_KEY` as a GitHub secret:
 - Thanks to the open-source community and the many libraries used in this project (React, TypeScript, Tailwind CSS, Firebase).
 - Thanks to Google Gemini API for powering the AI-based matching feature.
 - Inspiration for the project: many founders face difficulty finding the right co-founder or investor — this project aims to bridge that gap.
-- Thanks to any early beta-users, testers, mentors, or collaborators.
-[Shree Shashank - Collaborator & Co-author](https://github.com/ShreeshashankS)
-
 
 ## License
 
