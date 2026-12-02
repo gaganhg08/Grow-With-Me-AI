@@ -129,15 +129,6 @@ Make sure to add your `GEMINI_API_KEY` as a GitHub secret:
 [Shree Shashank - Collaborator & Co-author](https://github.com/ShreeshashankS)
 
 
-## 👤Authors
-Namith KP
-
-- GitHub: [Namith K P](https://github.com/Namith-kp)
-- Project URL: [Grow-With-Me-AI](https://github.com/Namith-kp/Grow-With-Me-AI)
-- Description: Engineering Student with interest in tech and startup-ecosystem matching platforms.
-
-
-
 ## License
 
 - [MIT](https://github.com/Namith-kp/Grow-With-Me-AI/blob/main/LICENSE)
